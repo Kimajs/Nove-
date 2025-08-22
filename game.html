@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Hi-Lo</title></head>
+<body>
+  <h2>Your balance: {{balance}}</h2>
+  <p>Server seed hash: {{server_seed_hash}}</p>
+  <p>Nonce: {{nonce}}</p>
+
+  <form action="/bet" method="post">
+    <input name="amount" placeholder="Bet (cents)">
+    <input name="guess" placeholder="high/low">
+    <input name="target" placeholder="Target (1-99)">
+    <input name="client_seed" placeholder="Client Seed">
+    <button>Bet</button>
+  </form>
+</body>
+</html>
